@@ -1,4 +1,4 @@
-<img width="100%" alt="Sanketh Elalli, AI & Automation Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=200&section=header&text=Sanketh%20Elalli&fontSize=54&fontColor=0E1014&fontAlignY=40&desc=AI%20and%20Automation%20Engineer%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descSize=17&descAlignY=68"/>
+<img width="100%" alt="Sanketh Elalli, AI &amp Automation Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=200&section=header&text=Sanketh%20Elalli&fontSize=54&fontColor=0E1014&fontAlignY=40&desc=AI%20and%20Automation%20Engineer%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descSize=17&descAlignY=68"/>
 
 <div align="center">
 
