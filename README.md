@@ -1,4 +1,4 @@
-<img width="100%" alt="Sanketh Elalli, AI and Automation Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=200&section=header&text=Sanketh%20Elalli&fontSize=54&fontColor=0E1014&fontAlignY=40&desc=AI%20and%20Automation%20Engineer%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descSize=17&descAlignY=68"/>
+<img width="100%" alt="Sanketh Elalli, AI & Automation Engineer" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=200&section=header&text=Sanketh%20Elalli&fontSize=54&fontColor=0E1014&fontAlignY=40&desc=AI%20and%20Automation%20Engineer%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descSize=17&descAlignY=68"/>
 
 <div align="center">
 
@@ -55,7 +55,7 @@ I build AI systems that take manual work out of sales, recruiting and operations
 </td>
 <td width="50%" valign="top">
 
-### ### <img alt="Lāya (co-founder)" src="https://img.shields.io/badge/L%C4%81ya-A63D2F?style=for-the-badge"/>
+### <img alt="Lāya (co-founder)" src="https://img.shields.io/badge/L%C4%81ya-A63D2F?style=for-the-badge"/>
 
 *Co-Founder*
 
