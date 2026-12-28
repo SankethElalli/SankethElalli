@@ -12,7 +12,6 @@
 <a href="https://discord.gg/6dTKFd4QqE"><img alt="Discord" src="https://img.shields.io/badge/Discord-1D5C63?style=for-the-badge&logo=discord&logoColor=white"/></a>
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=SankethElalli&style=flat-square&color=7A5612&label=profile+views"/>
-<img alt="Open to GTM, AI and automation roles" src="https://img.shields.io/badge/Open_to-GTM_%7C_AI_%2F_Automation_roles-C8B27E?style=flat-square&labelColor=0E1014"/>
 
 </div>
 
