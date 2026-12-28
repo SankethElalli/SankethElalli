@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img alt="What I work on" src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=18&pause=2500&color=C8B27E&background=0E1014&center=true&vCenter=true&width=650&height=44&lines=Building+RAG+pipelines+and+multi-agent+systems;Automating+sales+and+RevOps+with+AI;Founder+of+ScenePulse"/>
+<img alt="What I work on" src="https://readme-typing-svg.demolab.com/?font=Space+Grotesk&weight=600&size=18&pause=2500&color=C8B27E&background=0E1014&center=true&vCenter=true&width=650&height=44&lines=Building+RAG+pipelines+and+multi-agent+systems;Automating+sales+and+RevOps+with+AI;Co-Founder+of+L%C4%81ya"/>
 
 <br/>
 
@@ -55,12 +55,12 @@ I build AI systems that take manual work out of sales, recruiting and operations
 </td>
 <td width="50%" valign="top">
 
-### <img alt="Lāya (co-founder)" src="https://img.shields.io/badge/ScenePulse-A63D2F?style=for-the-badge"/>
+### ### <img alt="Lāya (co-founder)" src="https://img.shields.io/badge/L%C4%81ya-A63D2F?style=for-the-badge"/>
 
 *Co-Founder*
 
 - AI platform for live entertainment discovery, connecting fans, artists and venues.
-- Discovery platform made and dedicated mainly to artists.
+- Discovery platform completely dedicated to artists.
 
 </td>
 </tr>
@@ -116,6 +116,6 @@ I build AI systems that take manual work out of sales, recruiting and operations
 
 ## Background
 
-Previously at Anakin (YC S21) and CoreAIVideo | B.E. in Computer Science and Engineering, Jain College of Engineering and Technology (2025).
+Previously at Anakin (YC S21) and CoreAIVideo. B.E. in Computer Science and Engineering, Jain College of Engineering and Technology (2025).
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=90&section=footer&text=S&fontSize=44&fontColor=0E1014&fontAlignY=50"/>
