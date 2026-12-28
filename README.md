@@ -116,6 +116,6 @@ I build AI systems that take manual work out of sales, recruiting and operations
 
 ## Background
 
-Previously at Anakin (YC S21) and CoreAIVideo. B.E. in Computer Science and Engineering, Jain College of Engineering and Technology (2025).
+Previously at Anakin (YC S21) and CoreAIVideo | B.E. in Computer Science and Engineering, Jain College of Engineering and Technology (2025).
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=90&section=footer&text=S&fontSize=44&fontColor=0E1014&fontAlignY=50"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=C8B27E&height=90&section=footer&fontSize=44&fontColor=0E1014&fontAlignY=50"/>
