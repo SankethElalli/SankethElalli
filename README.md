@@ -1,67 +1,95 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sanketh%20Elalli&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%EF%BC%86%20Automation%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descAlignY=55&descSize=18" alt="header banner"/>
-
+<img width="100%" alt="Sanketh Elalli, AI and Automation Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=200&section=header&text=Sanketh%20Elalli&fontSize=50&fontColor=f8fafc&fontAlignY=36&desc=AI%20and%20Automation%20Engineer%20%7C%20Go-to-Market%20%7C%20Full-stack%20Developer&descSize=17&descAlignY=57"/>
+ 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&pause=1200&color=8AFFF1&center=true&vCenter=true&width=650&lines=GTM+AI+Engineer+%40+NetCom+Learning;Building+RAG+Pipelines+%26+Multi-Agent+Systems;Automating+Sales+%2B+RevOps+with+AI;Co-Founder+%40+Lāya)](https://git.io/typing-svg)
-
-<!-- Replace SankethElalli everywhere below with your actual GitHub handle -->
-![Profile Views](https://komarev.com/ghpvc/?username=SankethElalli&style=for-the-badge&color=70446a&label=PROFILE+VIEWS)
-![Open to Work](https://img.shields.io/badge/Open_to-GTM_|_AI_%2F_Automation_roles-brightgreen?style=for-the-badge)
-
+ 
+<img alt="What I work on" src="https://readme-typing-svg.demolab.com/?font=Inter&size=18&pause=2500&color=64748B&center=true&vCenter=true&width=650&lines=Building+RAG+pipelines+and+multi-agent+systems;Automating+sales+and+RevOps+with+AI;Founder+of+ScenePulse"/>
+ 
+<br/>
+ 
+<a href="https://snketh.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-334155?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/snketh"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge"/></a>
+<a href="mailto:elallisanketh7@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://discord.gg/6dTKFd4QqE"><img alt="Discord" src="https://img.shields.io/badge/Discord-334155?style=for-the-badge&logo=discord&logoColor=white"/></a>
+ 
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=SankethElalli&style=flat-square&color=475569&label=profile+views"/>
+<img alt="Open to GTM, AI and automation roles" src="https://img.shields.io/badge/Open_to-GTM_%7C_AI_%2F_Automation_roles-475569?style=flat-square"/>
+ 
 </div>
-
-<p align="center">
-<a href="https://discord.gg/6dTKFd4QqE"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/snketh"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:elallisanketh7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
-
-### About Me
-
-- Currently **GTM AI Engineer** at **NetCom Learning**, building AI-driven outreach automation, RAG pipelines, and multi-agent systems for Sales & RevOps
-- Deep in **n8n** workflow architecture, **Power Automate & Power Apps**, **CRM integrations** (Microsoft Dynamics 365, HubSpot), and LLM-powered pipelines using OpenAI & Anthropic Claude
-- Comfortable across the stack: Supabase/Postgres, vector search & RAPTOR retrieval, Next.js, and CRM/API integrations
-- Ask me about RAG pipelines, n8n automation, GTM engineering & Agentic architectures
-- Reach me at **elallisanketh7@gmail.com**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
-
-### Tech Stack
-
-**Languages**
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-
-**AI, Automation & Agents**
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Anthropic Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white) ![Dynamics 365](https://img.shields.io/badge/Dynamics_365-002050?style=for-the-badge&logo=microsoft&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
-
-**Frameworks & Runtime**
-
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-
-**Databases & Cloud**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-**Tools & DevOps**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3" alt="divider"/>
-
-### GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=SankethElalli&theme=tokyonight&hide_border=true"/>
-</p>
-
-### Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/SankethElalli/SankethElalli/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer"/>
+ 
+---
+ 
+## About
+ 
+I build AI systems that take manual work out of sales, recruiting and operations: workflow automation, RAG pipelines, multi-agent systems and the CRM integrations that connect them. Based in Bengaluru.
+ 
+## Selected work
+ 
+**Recruiting and care operations** (healthcare)
+- Improved an n8n screening workflow that turns Indeed applications into tiered CRM records, with manual review for incomplete ones.
+- Automating certification tracking and caregiver check-ins in GoHighLevel.
+ 
+**Sales and revenue operations**
+- Designed a post-call platform: RingCentral to transcription, CRM logging, AI-drafted follow-up and human approval in Teams before sending.
+- Designed an eight-stage outreach pipeline using ZoomInfo, Apollo and Dynamics 365, with rep review before every send.
+ 
+**AI agents**
+- Built an employee psychometric assessment system in Copilot Studio, integrated with Teams, Power Automate and Dataverse.
+ 
+**ScenePulse** (founder)
+- AI platform for live entertainment discovery, connecting fans, artists and venues.
+- Started as a hackathon build with 14 n8n workflows and 7 API integrations. Built with Next.js and Supabase.
+ 
+## Toolkit
+ 
+**AI and automation**<br/>
+<img alt="Claude" src="https://img.shields.io/badge/Claude-1e293b?style=flat-square&logo=claude&logoColor=white"/>
+<img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-1e293b?style=flat-square&logo=openai&logoColor=white"/>
+<img alt="LangChain" src="https://img.shields.io/badge/LangChain-1e293b?style=flat-square&logo=langchain&logoColor=white"/>
+<img alt="n8n" src="https://img.shields.io/badge/n8n-1e293b?style=flat-square&logo=n8n&logoColor=white"/>
+<img alt="Power Automate" src="https://img.shields.io/badge/Power_Automate-1e293b?style=flat-square&logo=powerautomate&logoColor=white"/>
+<img alt="Copilot Studio" src="https://img.shields.io/badge/Copilot_Studio-1e293b?style=flat-square&logo=copilot&logoColor=white"/>
+<img alt="GoHighLevel" src="https://img.shields.io/badge/GoHighLevel-1e293b?style=flat-square&logo=gohighlevel&logoColor=white"/>
+ 
+**CRM and GTM**<br/>
+<img alt="Dynamics 365" src="https://img.shields.io/badge/Dynamics_365-1e293b?style=flat-square&logo=dynamics365&logoColor=white"/>
+<img alt="HubSpot" src="https://img.shields.io/badge/HubSpot-1e293b?style=flat-square&logo=hubspot&logoColor=white"/>
+<img alt="Apollo" src="https://img.shields.io/badge/Apollo-1e293b?style=flat-square&logo=apollo&logoColor=white"/>
+<img alt="Clay" src="https://img.shields.io/badge/Clay-1e293b?style=flat-square&logo=clay&logoColor=white"/>
+<img alt="ZoomInfo" src="https://img.shields.io/badge/ZoomInfo-1e293b?style=flat-square&logo=zoominfo&logoColor=white"/>
+<img alt="HeyReach" src="https://img.shields.io/badge/HeyReach-1e293b?style=flat-square&logo=heyreach&logoColor=white"/>
+ 
+**Development**<br/>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=white"/>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=white"/>
+<img alt="Python" src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=white"/>
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-1e293b?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img alt="React" src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=white"/>
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1e293b?style=flat-square&logo=nextdotjs&logoColor=white"/>
+ 
+**Data, cloud and tools**<br/>
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-1e293b?style=flat-square&logo=supabase&logoColor=white"/>
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=white"/>
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=white"/>
+<img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-1e293b?style=flat-square&logo=googlecloud&logoColor=white"/>
+<img alt="Docker" src="https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=white"/>
+<img alt="Git" src="https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=white"/>
+ 
+## GitHub activity
+ 
+<div align="center">
+ 
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=SankethElalli&hide_border=true&background=00000000&ring=64748B&fire=64748B&currStreakNum=64748B&sideNums=64748B&currStreakLabel=64748B&sideLabels=64748B&dates=94A3B8&stroke=CBD5E1"/>
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SankethElalli/SankethElalli/output/github-contribution-grid-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/SankethElalli/SankethElalli/output/github-contribution-grid-snake.svg"/>
+</picture>
+ 
+</div>
+ 
+## Background
+ 
+Previously at Anakin (YC S21) and CoreAIVideo. B.E. in Computer Science and Engineering, Jain College of Engineering and Technology (2025).
+ 
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:334155&height=100&section=footer"/>
+ 
